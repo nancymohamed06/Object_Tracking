@@ -1,6 +1,6 @@
 # Object Tracking App
 
-![alt text](images.jpeg)
+![alt text](<Screenshot (107).png>)
 
 ## Overview
 
